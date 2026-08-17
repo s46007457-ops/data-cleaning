@@ -1,0 +1,26 @@
+ID,Name,Age,Gender,Income,Department
+1,Ravi,23,Male,35000,Sales
+2,Anitha,25,Female,45000,HR
+3,Rahul,,Male,50000,IT
+4,Sneha,27,Female,,HR
+5,Ravi,23,Male,35000,Sales
+6,Arjun,29,male,60000,IT
+7,Priya,31,FEMALE,70000,Finance
+8,Kiran,45,Male,90000,
+9,,28,Female,50000,Marketing
+10,Deepa,26,Female,47000,HR
+11,Vikram,34,Male,65000,Sales
+12,Nisha,22,Female,42000,HR
+13,Rohan,30,male,58000,it
+14,Meena,,Female,48000,Finance
+15,Suresh,38,MALE,72000,Sales
+16,Kavya,24,Female,39000,marketing
+17,Ajay,41,Male,1200000,Management
+18,Pooja,27,female,51000,HR
+19,Harsha,35,Male,68000,Finance
+20,Divya,29,Female,,IT
+21,Rakesh,32,Male,61000,Sales
+22,Anjali,26,FEMALE,45000,HR
+23,Rohit,31,,55000,IT
+24,Lakshmi,28,Female,47000,
+25, Karthik ,33,Male,63000,Sales
